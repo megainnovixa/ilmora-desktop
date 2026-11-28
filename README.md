@@ -8,7 +8,7 @@ Built for Pakistani schools: PKR amounts, multi-campus support, printable fee vo
 
 ## Download
 
-➡️ **[Download the latest version from Releases](../../releases/latest)** — one setup file: `Ilmora-Setup-v9.3.exe`. Run it, follow the short wizard, and Ilmora is installed with a Desktop shortcut (uninstall any time from Windows Settings → Apps).
+➡️ **[Download the latest version from Releases](../../releases/latest)** — one setup file: `Ilmora-Setup-v9.3.1.exe`. Run it, follow the short wizard, and Ilmora is installed with a Desktop shortcut (uninstall any time from Windows Settings → Apps).
 
 - **Free 3-day trial** on first run — full features, no card required.
 - After the trial, a license key unlocks the software. Keys are issued for your PC — the activation screen shows your machine code; send it to the developer (contact below) to get your key.
