@@ -10,6 +10,8 @@ Built for Pakistani schools: PKR amounts, multi-campus support, printable fee vo
 
 ➡️ **[Download the latest version from Releases](../../releases/latest)** — one setup file: `Ilmora-Setup-v9.4.exe`. Run it, follow the short wizard, and Ilmora is installed with a Desktop shortcut (uninstall any time from Windows Settings → Apps).
 
+🐧 **Linux (Ubuntu waghera):** usi Release se `Ilmora-Linux-v9.4.tar.gz` download karein, extract karke `install.sh` chalayen — Ilmora apps menu me aa jayega. Wahi database format hai: Windows wala `data` folder copy karke Linux par bhi khul jata hai, aur wahi license key dono par chalti hai.
+
 - **Free 3-day trial** on first run — full features, no card required.
 - After the trial, a license key unlocks the software. Keys are issued for your PC — the activation screen shows your machine code; send it to the developer (contact below) to get your key.
 - Your data is never deleted or locked away: even with an expired license, the activation screen lets you take a full data backup/export.
